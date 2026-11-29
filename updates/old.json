@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "2.6-old",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/old-26/Launcher-Poky-Lite-Old-2.6-old.apk",
-  "sha256": "5fad900e230fd71f47271ae6df162ac37ef9a9ba5e4d7258899cf4071d5bc83e",
-  "size": 5673837,
+  "versionCode": 27,
+  "versionName": "2.7-old",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/old-27/Launcher-Poky-Lite-Old-2.7-old.apk",
+  "sha256": "2d69174107d93e851655f2201e851c511c9e6bba0d04fd9755e359dfb25a533d",
+  "size": 21155899,
   "notes": "",
-  "date": "2026-11-24 14:35"
+  "date": "2026-11-29 03:44"
 }
