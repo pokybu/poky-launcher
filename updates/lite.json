@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "2.9-lite",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-29/Launcher-Poky-2.9-lite.apk",
-  "sha256": "fa95b0e6369996bf446657f5480808b27a452baac7c45b718d6e52e981fc0016",
-  "size": 18990478,
-  "notes": "",
-  "date": "2026-12-02 03:40"
+  "versionCode": 31,
+  "versionName": "3.1-lite",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-31/Launcher-Poky-3.1-lite.apk",
+  "sha256": "018c520ef84a4d162c9bcfcd902d5a29c0d92c435d5107d4798c61a85f3fdbd1",
+  "size": 19019245,
+  "notes": "-skin 2 carplay en modo test \n-Faltan cosas que estan programadas\nsolo hay que esperar",
+  "date": "2026-12-03 18:10"
 }
