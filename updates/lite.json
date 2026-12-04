@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "3.6-lite",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-36/Launcher-Poky-3.6-lite.apk",
-  "sha256": "46812db30adb2970ec4d44e275a87055756f23635bb2099dce23bed3d1f59964",
-  "size": 19043619,
-  "notes": "",
-  "date": "2026-12-04 04:42"
+  "versionCode": 42,
+  "versionName": "3.12-lite",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-42/Launcher-Poky-3.12-lite.apk",
+  "sha256": "0232db5fdd8ecfaf682e594967c0b35cae9d4c3a9f9aa6231bb12671edcefbfc",
+  "size": 19132835,
+  "notes": "-debes borrar carplay lite y volverlo a instalar para actualizar\n-se agrego mapa como navegador\n-se agrego youtube en segundo panel usando el boton de video dentro del cuadro",
+  "date": "2026-12-04 05:24"
 }
