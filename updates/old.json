@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "3.1-old",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/old-31/Launcher-Poky-Lite-Old-3.1-old.apk",
-  "sha256": "6730ac370a82fbfc36f36e46e4a62be857cbe95544626120892ea8a9050ccabf",
-  "size": 21570543,
-  "notes": "-skin 2 carplay en modo test \n-Faltan cosas que estan programadas\nsolo hay que esperar",
-  "date": "2026-12-03 18:10"
+  "versionCode": 45,
+  "versionName": "3.15-old",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/old-45/Launcher-Poky-Lite-Old-3.15-old.apk",
+  "sha256": "59c8672cc025f6037c993194b69a0bd3f98b922f54ca65ebebe4d30e132cd321",
+  "size": 70707659,
+  "notes": "-debes borrar carplay lite y volverlo a instalar para actualizar\n-se agrego mapa como navegador\n-se agrego youtube en segundo panel usando el boton de video dentro del cuadro",
+  "date": "2026-12-05 10:23"
 }
