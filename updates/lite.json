@@ -1,9 +1,9 @@
 {
-  "versionCode": 54,
-  "versionName": "3.24-lite",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-54/Launcher-Poky-3.24-lite.apk",
-  "sha256": "c8d61c97d147e8b122f57c702fd8fb3a1483647144216e0a3e41aaee1a905773",
-  "size": 19194277,
-  "notes": "-se agregaron sugerencias al mapa original\n-modificaciones y mejoras al mapa original\n-ahora pide los permisos necesarios para poder usar el el mapa\notros cambios como skin custom. (faltan detalles aun)",
-  "date": "2026-12-09 03:08"
+  "versionCode": 66,
+  "versionName": "3.36-lite",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-66/Launcher-Poky-3.36-lite.apk",
+  "sha256": "1591aead438c85d58134deff0a20cb7b6a51d75d4519600d3e021893b77ee60e",
+  "size": 19636082,
+  "notes": "-se agregaron extras en mapa\nse borraron opciones.",
+  "date": "2026-12-10 00:46"
 }
