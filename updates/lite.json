@@ -1,9 +1,9 @@
 {
-  "versionCode": 66,
-  "versionName": "3.36-lite",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-66/Launcher-Poky-3.36-lite.apk",
-  "sha256": "1591aead438c85d58134deff0a20cb7b6a51d75d4519600d3e021893b77ee60e",
-  "size": 19636082,
-  "notes": "-se agregaron extras en mapa\nse borraron opciones.",
-  "date": "2026-12-10 00:46"
+  "versionCode": 70,
+  "versionName": "3.40-lite",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-70/Launcher-Poky-3.40-lite.apk",
+  "sha256": "9f7c79c64948b72a6a83c03c5f65345578dee2eb478d78720fdad90e1b0a04e6",
+  "size": 19642652,
+  "notes": "",
+  "date": "2026-12-10 20:10"
 }
