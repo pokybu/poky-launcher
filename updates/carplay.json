@@ -1,9 +1,9 @@
 {
-  "versionCode": 49,
-  "versionName": "1.48",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-49/Carplay-Lite-1.48.apk",
-  "sha256": "c60a950f91be3155103635ac3e2c113a8db7b410037748c1c2f926dea832bbaa",
-  "size": 1598195,
+  "versionCode": 55,
+  "versionName": "1.54",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-55/Carplay-Lite-1.54.apk",
+  "sha256": "0d6c0dde0b3e966c75862506b800f469de24daf8fbec9ded825ca6c4bdeaf89b",
+  "size": 1766128,
   "notes": "- TV en vivo: 21 canales chilenos. Toca el botón TV en la barra de YouTube.\n- Tutorial: te enseña a usar la app paso a paso. Puedes repetirlo en Ajustes > Ver tutorial.\n- Menú Apps: mantén presionada una app para agregarla al menú o desinstalarla.\n- La barra de YouTube ahora se adapta a pantallas angostas.\nversion. 1.48",
-  "date": "2026-12-11 04:21"
+  "date": "2026-12-11 05:53"
 }
