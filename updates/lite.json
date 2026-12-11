@@ -1,9 +1,9 @@
 {
-  "versionCode": 73,
-  "versionName": "3.43-lite",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-73/Launcher-Poky-3.43-lite.apk",
-  "sha256": "b226dfd802a45ea59cd50bbb8a2bc3a9f3a8633f426e80bf445b3188e4392d05",
-  "size": 20106397,
+  "versionCode": 79,
+  "versionName": "3.49-lite",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-79/Launcher-Poky-3.49-lite.apk",
+  "sha256": "055807da16c25e9b67b2149f2363a758be53af5f82a87141d820c80725829c08",
+  "size": 20274118,
   "notes": "- TV en vivo: 21 canales chilenos. Toca el botón TV en la barra de YouTube.\n- Tutorial: te enseña a usar la app paso a paso. Puedes repetirlo en Ajustes > Ver tutorial.\n- Menú Apps: mantén presionada una app para agregarla al menú o desinstalarla.\n- La barra de YouTube ahora se adapta a pantallas angostas.\nversion. 1.48",
-  "date": "2026-12-11 04:23"
+  "date": "2026-12-11 05:54"
 }
