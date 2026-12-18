@@ -1,9 +1,9 @@
 {
-  "versionCode": 56,
-  "versionName": "1.55",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-56/Carplay-Lite-1.55.apk",
-  "sha256": "560e793de3f0ac0c61942644bdfa3351070c976a4efc87cb20bd146844c57afc",
-  "size": 1766341,
+  "versionCode": 57,
+  "versionName": "1.56",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-57/Carplay-Lite-1.56.apk",
+  "sha256": "a34e0a217a7796aec1074e0c4243c80ecac8da9a04aede6e399603db4ece33b5",
+  "size": 1770246,
   "notes": "-solucion a error de busqueda gps",
-  "date": "2026-12-18 07:00"
+  "date": "2026-12-18 07:09"
 }
