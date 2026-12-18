@@ -1,9 +1,9 @@
 {
-  "versionCode": 64,
-  "versionName": "1.63",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-64/Carplay-Lite-1.63.apk",
-  "sha256": "bfb7d4d218c6791e93e5f53787275a8d8c7fca39a3e59e5c200339ab5232b490",
-  "size": 1775308,
-  "notes": "-cambio boton play por limpiador",
-  "date": "2026-12-18 09:48"
+  "versionCode": 69,
+  "versionName": "1.68",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-69/Carplay-Lite-1.68.apk",
+  "sha256": "945742d354724a900de86a4edfb1869f91f7ba13bd5ec7d02e19e3cfb93cca97",
+  "size": 1776206,
+  "notes": "",
+  "date": "2026-12-18 12:04"
 }
