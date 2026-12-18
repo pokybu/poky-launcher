@@ -1,9 +1,9 @@
 {
-  "versionCode": 61,
-  "versionName": "1.60",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-61/Carplay-Lite-1.60.apk",
-  "sha256": "acd794a38a7096d71af2d347cc3aec49c4508d2c1c82e46851ebac7f204011a9",
-  "size": 1780562,
-  "notes": "-solucion a error de busqueda gps",
-  "date": "2026-12-18 08:37"
+  "versionCode": 62,
+  "versionName": "1.61",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-62/Carplay-Lite-1.61.apk",
+  "sha256": "5ca3fe3b405e74cc52ee512a39358e8155834a3a8d65facd7200823c9e1880de",
+  "size": 1786304,
+  "notes": "-cambio boton play por limpiador",
+  "date": "2026-12-18 09:18"
 }
