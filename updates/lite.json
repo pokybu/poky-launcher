@@ -1,9 +1,9 @@
 {
-  "versionCode": 84,
-  "versionName": "3.54-lite",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-84/Launcher-Poky-3.54-lite.apk",
-  "sha256": "b961e2a37dc4f471238d268530e7f2e50e9dc94f33c54d8bf58d791da8769103",
-  "size": 20284915,
+  "versionCode": 85,
+  "versionName": "3.55-lite",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/lite-85/Launcher-Poky-3.55-lite.apk",
+  "sha256": "cbcd761d46b5bba883d7bdc7063c200e4f5de0e3ad38370f3400f7c8619a46d7",
+  "size": 20288133,
   "notes": "-solucion a error de busqueda gps",
-  "date": "2026-12-18 07:30"
+  "date": "2026-12-18 08:37"
 }
