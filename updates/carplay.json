@@ -1,9 +1,9 @@
 {
-  "versionCode": 55,
-  "versionName": "1.54",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-55/Carplay-Lite-1.54.apk",
-  "sha256": "0d6c0dde0b3e966c75862506b800f469de24daf8fbec9ded825ca6c4bdeaf89b",
-  "size": 1766128,
-  "notes": "- TV en vivo: 21 canales chilenos. Toca el botón TV en la barra de YouTube.\n- Tutorial: te enseña a usar la app paso a paso. Puedes repetirlo en Ajustes > Ver tutorial.\n- Menú Apps: mantén presionada una app para agregarla al menú o desinstalarla.\n- La barra de YouTube ahora se adapta a pantallas angostas.\nversion. 1.48",
-  "date": "2026-12-11 05:53"
+  "versionCode": 56,
+  "versionName": "1.55",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-56/Carplay-Lite-1.55.apk",
+  "sha256": "560e793de3f0ac0c61942644bdfa3351070c976a4efc87cb20bd146844c57afc",
+  "size": 1766341,
+  "notes": "-solucion a error de busqueda gps",
+  "date": "2026-12-18 07:00"
 }
