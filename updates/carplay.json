@@ -1,9 +1,9 @@
 {
-  "versionCode": 83,
-  "versionName": "1.82",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-83/Carplay-Lite-1.82.apk",
-  "sha256": "6448ecec502333378b6f1740818aca9a6f6b68876a0b275620de0b690d40f8c5",
-  "size": 1799123,
-  "notes": "+odometro\n+mando volante \n+optimizacion\n+solucion reproducir videos en ventana pequeña\n+video flotante y acceso a quedar en frente\n+botones en gps y esconder botones gps\n+boton gps guia en cuadro pequeño\n+se puede borrar el logo pokybu dejando el texto en blanco\n+se cambio boton musica por limpiador de memoria",
-  "date": "2026-12-20 00:59"
+  "versionCode": 84,
+  "versionName": "1.83",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-84/Carplay-Lite-1.83.apk",
+  "sha256": "4763aa51b258a4a70e5e42d976df91f0612a655c965d98265066f5cf9e3a03c6",
+  "size": 1797897,
+  "notes": "",
+  "date": "2026-12-28 03:48"
 }
