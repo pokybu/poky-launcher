@@ -1,9 +1,9 @@
 {
-  "versionCode": 84,
-  "versionName": "1.83",
-  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-84/Carplay-Lite-1.83.apk",
-  "sha256": "4763aa51b258a4a70e5e42d976df91f0612a655c965d98265066f5cf9e3a03c6",
-  "size": 1797897,
+  "versionCode": 85,
+  "versionName": "1.84",
+  "url": "https://github.com/pokybu/poky-launcher/releases/download/carplay-85/Carplay-Lite-1.84.apk",
+  "sha256": "e7f4292adce37064022032df9b72d9943bb48865d8f60d4148f28dcf23d2f907",
+  "size": 1801194,
   "notes": "",
-  "date": "2026-12-28 03:48"
+  "date": "2026-12-29 17:15"
 }
